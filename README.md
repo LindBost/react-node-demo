@@ -14,6 +14,7 @@ A simple fullstack app with:
 
 
 2. Start frontend:
+    ```bash
     cd frontend
     npm install
     npm start
